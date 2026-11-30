@@ -1,0 +1,81 @@
+:root {
+  --pino: #12372a;
+  --baya: #b3262e;
+  --nieve: #f3f7fa;
+  --oro: #d4a537;
+  --tinta: #1d2a26;
+}
+
+body {
+  font-family: "Nunito", system-ui, sans-serif;
+  background: var(--nieve);
+  color: var(--tinta);
+}
+
+h1, h2, h3 { font-family: "Mountains of Christmas", cursive; }
+
+.sitio { min-height: 100vh; display: flex; flex-direction: column; }
+
+/* Sección de títulos */
+.titulos { background: var(--baya); color: #fff; padding: 1.5rem 1rem; }
+.titulos h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); margin: 0; }
+.titulos p { margin: 0; color: #fbe9c4; }
+
+/* Sección del menú */
+.menu { background: var(--pino); padding: .4rem; }
+.menu .nav-link { color: #e8f0ec; font-weight: 600; }
+.menu .nav-link:hover { color: var(--oro); }
+.menu .nav-link:focus-visible { outline: 2px solid var(--oro); outline-offset: 2px; }
+.menu .nav-link.activo { color: var(--oro); border-bottom: 2px solid var(--oro); }
+
+/* Contenido */
+.cuerpo { flex: 1; padding: 1.5rem; max-width: 1200px; }
+main h2 { color: var(--pino); font-size: 2.2rem; }
+
+.bienvenida {
+  background: var(--pino);
+  color: #fff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+.bienvenida h2 { color: var(--oro); }
+
+/* Card propio */
+.tarjeta {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.25rem;
+  border-top: 6px solid var(--baya);
+  height: 100%;
+}
+.tarjeta-verde { border-top-color: var(--pino); }
+.tarjeta-icono { font-size: 2rem; }
+.tarjeta h3 { font-size: 1.7rem; }
+
+/* Carrusel */
+.carrusel-img { height: 420px; object-fit: cover; border-radius: 10px; }
+.carousel-caption { background: rgba(18, 55, 42, .65); border-radius: 8px; }
+
+/* Galería */
+.galeria-img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; }
+
+/* Lista de regalos */
+.btn-boton { background: var(--baya); color: #fff; }
+.btn-boton:hover { background: #8f1d24; color: #fff; }
+.tachado { text-decoration: line-through; opacity: .6; }
+
+/* Redes sociales */
+.redes {
+  background: #fff;
+  border-left: 6px solid var(--oro);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+}
+.redes h2 { font-size: 1.8rem; color: var(--baya); }
+.redes li { padding: .25rem 0; }
+.redes a { color: var(--pino); font-weight: 700; text-decoration: none; }
+.redes a:hover { text-decoration: underline; }
+
+/* Footer */
+.pie { background: var(--pino); color: #e8f0ec; padding: 1rem; }
